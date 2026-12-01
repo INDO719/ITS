@@ -98,6 +98,7 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  Там, мы найдем то самое место. Там сы станем наконец-то свободными.
  Amazing grace. How sweet the sound
  That saved a wretch like me
+ I once was lost, but now am found
  """
 
 predict = sentence.lower().split()
