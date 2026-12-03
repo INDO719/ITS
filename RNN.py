@@ -100,6 +100,8 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  That saved a wretch like me
  I once was lost, but now am found
  Was blind, but now I see.
+ 
+ T'was grace that taught my heart to fear,
  """
 
 predict = sentence.lower().split()
