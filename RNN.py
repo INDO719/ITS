@@ -103,6 +103,7 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  
  T'was grace that taught my heart to fear,
  And grace my fear relieved;
+ How precious did that grace appear
  """
 
 predict = sentence.lower().split()
