@@ -96,6 +96,7 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  Удивительная земля, и имя ей - Винланд.
  Там нет войн и работорговцев, а земля богата и плодородна.
  Там, мы найдем то самое место. Там сы станем наконец-то свободными.
+ 
  Amazing grace. How sweet the sound
  That saved a wretch like me
  I once was lost, but now am found
@@ -104,6 +105,7 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  T'was grace that taught my heart to fear,
  And grace my fear relieved;
  How precious did that grace appear
+ The hour I first believed.
  """
 
 predict = sentence.lower().split()
