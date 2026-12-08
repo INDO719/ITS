@@ -106,6 +106,8 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  And grace my fear relieved;
  How precious did that grace appear
  The hour I first believed.
+ 
+ Through many dangers, toils and snares,
  """
 
 predict = sentence.lower().split()
