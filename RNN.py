@@ -108,6 +108,7 @@ sentence = """У меня нет врагов, и ни у кого их нет.
  The hour I first believed.
  
  Through many dangers, toils and snares,
+ We have already come.
  """
 
 predict = sentence.lower().split()
